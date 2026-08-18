@@ -1,7 +1,7 @@
 the stuff you get when you eat the non orange orbs.
 
 # Ears
-they're on your head, also when you have them on you can [[Animal Noise#Meow]]
+they're on your head, also when you have them on you can Meow, which is an [[Animal Noise]]
 ## White
 they're white cat ears, what did you expect?
 ## Black
