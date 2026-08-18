@@ -1,0 +1,1 @@
+/become is the command needed to go back to being a cat or fox person if you lose your tail and/or ears. if you didn't eat an orb, well the command won't work for you (unless you like being called dingus). also the command only works on the last orb you ate.
