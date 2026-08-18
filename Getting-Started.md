@@ -4,6 +4,6 @@ first you wanna at least get iron tools. you might end up stumbling into [[The C
 
 Eat the orb (if there is an orb, if theres the [[Dud Card]] well then get fucked) and now you're a Kemonomimi. Hooray!
 
-If you accidentally lose or destroy your new appendages (which you can also remove, but why would you do that), you can just run [[/become]] to become one again.
+If you accidentally lose or destroy your new appendages (which you can also remove, but why would you do that), you can just run [[become|/become]] to become one again.
 
 thats basically it for now
