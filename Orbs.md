@@ -1,1 +1,0 @@
-Mysterious Orbs that live inside the [[Pedestal]] inside [[The Cube]]. you can eat them to either get one of the [[Wearables]]. they look like balls but with ears and tails because who needs subtlety. for why you can eat them? idk.
