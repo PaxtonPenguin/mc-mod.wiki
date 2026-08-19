@@ -1,1 +1,3 @@
-a cube made out of [[White Tuff]], glowstone, and the [[Pedestal]]. contains either one of the [Orbs](Items#Orbs) or the [Dud Card](Items#Dud-Card) inside. you can find these pretty close to the surface. there is no lore to why it exists, it just does.
+a cube made out of [White Tuff](Blocks#White-Tuff), glowstone, and the [Pedestal](Blocks#Pedestal). contains either one of the [Orbs](Items#Orbs) or the [Dud Card](Items#Dud-Card) inside. you can find these pretty close to the surface. there is no lore to why it exists, it just does.
+
+![the cube viewed in Spectator Mode](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/the%20cube.png)
