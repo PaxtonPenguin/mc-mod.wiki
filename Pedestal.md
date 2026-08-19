@@ -1,1 +1,0 @@
-the thing in the middle of [[The Cube]] that gives you your [[Orbs]] (or the [[Dud Card]])
