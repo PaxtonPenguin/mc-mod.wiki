@@ -10,8 +10,10 @@ the crafting recipe is just tuff and white dye, that's it. theres no shape to it
 
 # Missing Texture
 just a cube with no textures nor model, it exists out of spite, it insisted upon itself
+
 ![the missing texture crafting recipe](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/missing%20texture%20crafting.png)
 
 # Shelf
 just a shelf
+
 ![the shelf crafting recipe](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/shelf%20crafting.png)
