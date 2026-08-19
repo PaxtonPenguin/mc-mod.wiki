@@ -1,1 +1,1 @@
-a cube made out of [[White Tuff]], glowstone, and the [[Pedestal]]. contains either one of the [[Orbs]] or the [[Dud Card]] inside. you can find these pretty close to the surface. there is no lore to why it exists, it just does.
+a cube made out of [[White Tuff]], glowstone, and the [[Pedestal]]. contains either one of the [Orbs](Items#Orbs) or the [Dud Card](Items#Dud-Card) inside. you can find these pretty close to the surface. there is no lore to why it exists, it just does.
