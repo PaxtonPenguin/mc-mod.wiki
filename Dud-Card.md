@@ -1,1 +1,0 @@
-you know the Dud Card from the simpsons? it's like that except it doesn't turn you into homer.
