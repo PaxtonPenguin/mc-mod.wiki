@@ -7,4 +7,5 @@ Mysterious Orbs that live inside the [[Pedestal]] inside [[The Cube]]. you can e
 you know the Dud Card from the simpsons? it's like that except it doesn't turn you into homer.
 
 ## Bottle of Mysterious Liquid
+caused by making an [[Animal Noise]] while holding a glass bottle
 _don't drink it_
