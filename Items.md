@@ -9,3 +9,18 @@ you know the Dud Card from the simpsons? it's like that except it doesn't turn y
 ## Bottle of Mysterious Liquid
 caused by making an [[Animal Noise]] while holding a glass bottle
 _don't drink it_
+
+## PBN Baby
+you use the mysterious liquid and the [Missing Texture](Blocks#Missing-Texture) block to make him, why would you though
+
+## Blank Record
+a blank vinyl record, used to craft the records
+
+## Baby LP
+why did you make this (crafted by baby and vinyl)
+
+## Inferno LP
+you can make it worse by making another and crafting both of them together, you can also do it again to get an even worse version, and you can wax them (first inferno lp crafted with lava bucket and vinyl)
+
+## Potion of Random Become
+turn one of your friends into a random furry :3 (brewed with water and baby)
