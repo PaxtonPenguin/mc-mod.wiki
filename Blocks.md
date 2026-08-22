@@ -8,7 +8,7 @@ it's technically Polished Tuff but whatever. it's what the walls of [[The Cube]]
 
 the crafting recipe is just tuff and white dye, that's it. theres no shape to it, go nuts
 
-![how do i describe this](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/white-tuff.png)
+![how do i describe this](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/white%20tuff.png)
 
 ## Missing Texture
 just a cube with no textures nor model, it exists out of spite, it insisted upon itself
