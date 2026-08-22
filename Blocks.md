@@ -8,6 +8,8 @@ it's technically Polished Tuff but whatever. it's what the walls of [[The Cube]]
 
 the crafting recipe is just tuff and white dye, that's it. theres no shape to it, go nuts
 
+![how do i describe this](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/white tuff.png)
+
 ## Missing Texture
 just a cube with no textures nor model, it exists out of spite, it insisted upon itself
 
@@ -21,5 +23,9 @@ just a shelf
 ## Baby Block
 9 [babies](Items#PBN-Baby) create this
 
+![block with all sides being the pbn baby](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/babyblock.png)
+
 ## sufraiseii Block
 made with baby block and fully weathered and waxed [Inferno LP](Items#Inferno-LP)
+
+![how do i describe this](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/sufraiseii.png)
