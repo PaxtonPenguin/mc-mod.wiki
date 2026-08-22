@@ -3,6 +3,8 @@ a page with all the blocks
 ## Pedestal
 the thing in the middle of [[The Cube]] that gives you your [Orbs](Items#Orbs) (or the [Dud Card](Items#Dud-Card))
 
+![the pedestal](https://raw.githubusercontent.com/PaxtonPenguin/mc-mod/refs/heads/main/images/pedestal.png)
+
 ## White Tuff
 it's technically Polished Tuff but whatever. it's what the walls of [[The Cube]] are made out of. 
 
